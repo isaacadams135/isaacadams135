@@ -1,4 +1,4 @@
-I am 22 year Java Developer & Cybersecurity Analyst. My interests span across web development and mobile. Constantly try to expand my knowledge in this fields. I am open mind person with a willingness to learn and develop. Currently based in Ghana GH 
+I am 23 year Java Developer & Cybersecurity Analyst. My interests span across web development and mobile. Constantly try to expand my knowledge in this fields. I am open mind person with a willingness to learn and develop. Currently based in Ghana GH 
 
 # 💻 Tech Stack:
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
